@@ -1,0 +1,1 @@
+Upload index.html to a public GitHub repository. Then Settings > Pages > Deploy from a branch > main > /(root) > Save. Media pickers are local previews; add actual media files to the repository for visitors to see them online.
